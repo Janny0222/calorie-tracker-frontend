@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --warm-bg:           #faf5ee;
+    --warm-surface:      #ffffff;
+    --warm-border:       #f0d9b0;
+    --warm-accent:       #BA7517;
+    --warm-accent-light: #EF9F27;
+    --warm-accent-muted: #FAC775;
+    --warm-text:         #412402;
+    --warm-muted:        #854F0B;
+  }
+  .dark {
+    --warm-bg:           #1c1610;
+    --warm-surface:      #2a2118;
+    --warm-border:       #4a3520;
+    --warm-accent:       #EF9F27;
+    --warm-accent-light: #FAC775;
+    --warm-accent-muted: #854F0B;
+    --warm-text:         #faf5ee;
+    --warm-muted:        #c49a6c;
+  }
+  body {
+    @apply bg-warm-bg text-warm-text;
+  }
+}
