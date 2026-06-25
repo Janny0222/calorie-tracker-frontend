@@ -6,8 +6,8 @@ import { useUiStore } from '../store/uiStore'
 import { Card } from '../components/ui/Card'
 import { Button } from '../components/ui/Button'
 import { Input } from '../components/ui/Input'
-import { formatKcal, formatMacro } from '../lib/formatters'
-import type { ActivityLevel, Goal, Sex, UpdateProfilePayload } from '../types/user.types'
+import { formatKcal } from '../lib/formatters'
+import type { UpdateProfilePayload } from '../types/user.types'
 
 export function ProfilePage() {
   const { data: me, isLoading } = useProfile()
